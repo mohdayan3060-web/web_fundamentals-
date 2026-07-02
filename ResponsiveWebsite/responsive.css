@@ -1,0 +1,111 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#parents{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center ; 
+  /* flex-direction: column; */
+  /* flex-direction: column-reverse; */
+  flex-direction: row ; 
+  /* flex-direction: row-reverse; */
+  
+  /* y-axis
+  align item-
+  */
+
+  justify-content: center;
+  /* justify-content: space-around;
+  justify content is used for x-axis
+   */
+   justify-content: space-evenly;
+
+
+   flex-wrap: nowrap;
+
+
+}
+
+#box1{
+height: 200px;
+width: 200px;
+background-color: blueviolet;
+/* flex-shrink: 2;  is when we give parents nowrap then we use flex shrink*/
+}
+#box2{
+height: 200px;
+width: 200px;
+background-color: rgb(14, 214, 190);
+
+}
+#box3{
+height: 200px;
+width: 200px;
+background-color: rgb(232, 207, 42);
+}   
+
+#box4{
+height: 200px;
+width: 200px;
+background-color: rgb(179, 40, 13);
+}   
+h6{
+    font-size:15px;
+}
+
+#navbar{
+    background-color: rgb(221, 224, 223);
+    height: 40px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    
+
+}
+#display_grid{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    /* grid-auto-flow: column; */
+   grid-template-columns: 1fr 1fr 1fr 1fr;
+
+    
+}
+#child1{
+    background: #e25454;
+    height: 500px;
+    width: 200px;
+    border:2px solid blanchedalmond;
+}
+#child2{
+    background: #b3ee53;
+    height: 500px;
+    width: 200px;
+    border:2px solid blanchedalmond;
+
+}#child3{
+    background: #38efe0;
+    height: 500px;
+    width: 200px;
+    border:2px solid blanchedalmond;
+
+}#child4{
+    background: #8c3aef;
+    height: 500px;
+    width: 200px;
+    border:2px solid blanchedalmond;
+
+}
